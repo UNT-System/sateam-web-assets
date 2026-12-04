@@ -5,6 +5,11 @@
     "target": " https://registration.unt.edu?utm_source=RegistrationSpring2027_02&utm_medium=MyUntPagelet&utm_campaign=Spring2027"
   },
   {
+    "image": "unt_global_accelerator_pagelet_2026.jpg",
+    "alt": "UNT Global Accelerator. Earn 6 credit hours 100% online this spring with the UNT Global Career Accelerator course! Build your resume and gain meaningful career experience with leading multinational companies. Learn more at careeraccelerator.unt.edu.",
+    "target": "https://www.careeraccelerator.unt.edu/?utm_source=RegistrationSpring2027_05&utm"
+  },
+  {
     "image": "unt_fall_commencement_rsvp_2026.png",
     "alt": "Ready for Fall 2026 Commencement? Check your grad app status in your myUNT portal. Once approved, RSVP by 5pm Nov. 6 QR code linking to unt.edu/commencement/checklist",
     "target": "https://www.unt.edu/commencement/checklist.html#rsvp"
@@ -18,10 +23,5 @@
     "image": "unt_mental_health_pagelet_fall_2026.jpg",
     "alt": "Finals can be stressful. Connect with a community of peers who understand. Join Togetherall for free and visit mentalhealthmatters.unt.edu for additional mental health resources. Togetherall offers anonymous peer-to-peer mental health supports in a safe, supportive online community. Free through UNT’s Counseling and Testing Services.",
     "target": "https://togetherall.com/en-us/why-join/"
-  },
-  {
-    "image": "unt_stock_fallAdminBuilding.jpg",
-    "alt": "Students cross the sidewalks in front of the Administration building as campus trees turn to golden fall colors.",
-    "target": "https://my.unt.edu"
   }
 ]
